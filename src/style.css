@@ -378,15 +378,6 @@ a, button, [role="button"], .chips span, label {
 .project__open { display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 50%; border: 1px solid color-mix(in srgb, var(--ink) 20%, transparent); transition: background-color .4s, color .4s, transform .5s var(--ease), border-color .4s; flex: none; }
 .project:hover .project__open { background: var(--ember); border-color: var(--ember); transform: rotate(-45deg); }
 
-.wip { margin-top: clamp(60px, 8vw, 120px); display: grid; grid-template-columns: 1fr 1.2fr; gap: 0; border-radius: var(--radius); overflow: hidden; background: var(--ink); color: var(--ivory); }
-.wip__viz { position: relative; min-height: 280px; display: grid; place-items: center; background: radial-gradient(70% 70% at 50% 50%, color-mix(in srgb, var(--ember) 18%, transparent), transparent 70%); }
-.wip__viz svg { width: 80%; overflow: visible; }
-.wip__line { fill: none; stroke: var(--ember); stroke-width: 1.6; stroke-linejoin: round; stroke-dasharray: 600; stroke-dashoffset: 600; animation: ecg 3.2s linear infinite; filter: drop-shadow(0 0 6px var(--ember)); }
-@keyframes ecg { to { stroke-dashoffset: -600; } }
-.wip__bpm { position: absolute; left: 24px; bottom: 20px; opacity: .7; }
-.wip__text { padding: clamp(28px, 4vw, 52px); }
-.wip__text h3 { font-size: clamp(36px, 3.6vw, 56px); letter-spacing: -.045em; font-weight: 500; margin: 20px 0 12px; line-height: 1; }
-.wip__text p { opacity: .75; margin: 0 0 24px; }
 
 /* ---------------- Education ---------------- */
 .edu { position: relative; padding-left: clamp(0px, 3vw, 40px); }
@@ -499,7 +490,6 @@ a, button, [role="button"], .chips span, label {
   .project:nth-child(even) { margin-top: 0; }
   .project__frame { aspect-ratio: 4 / 3.6; }
   .project__meta { display: none; }
-  .wip { grid-template-columns: 1fr; }
   .edu__item { grid-template-columns: 1fr; gap: 12px; padding-left: 20px; }
   .skills__grid { grid-template-columns: 1fr; }
   .skill--wide { grid-column: auto; }
